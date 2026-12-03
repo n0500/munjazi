@@ -1,0 +1,9 @@
+{
+  "functions": [
+    {
+      "source": "private-sync",
+      "codebase": "private-sync",
+      "runtime": "nodejs22"
+    }
+  ]
+}
